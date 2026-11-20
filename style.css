@@ -201,6 +201,10 @@ body {
   color: grey;
 }
 
+del {
+  color: grey;
+}
+
 .discription {
   display: flex;
   margin-top: 10px;
